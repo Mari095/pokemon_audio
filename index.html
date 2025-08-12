@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pokemones :p</title>
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            .fondo {
+                background-color: rgb(255, 234, 245);
+                display: flex;
+                justify-content: center;
+                min-height: 100vh;
+                padding: 2rem;
+            }
+            .contenidocentral {
+                background-color: rgb(251, 135, 220);
+                max-width: 5000px;
+                width: 90%;
+                padding: 2rem;
+                border-radius: 12px;
+            }
+            body {
+                background-color: rgb(251, 135, 220);
+            }
+            .caja1 {
+                background-color: linear-gradient rgb(251, 135, 220);
+                padding: 10px;
+            }
+
+
+            .jigglypuff , .combee , .phanpy , .celebi , .phantump , .umbreon {
+                width: 330px;
+                height: 350px;
+                border: 2px solid black;
+                float: left;
+            }
+
+            .jigglypuff img  {
+                width: 150px;
+                margin-left: 50px;
+                margin-right: 50px;
+                margin-bottom: 25px;
+            }
+            
+
+            .combee img {
+                width: 275px;
+                margin-left: 15px;
+                margin-bottom: 70px;
+            }
+
+            .phanpy img {
+                width: 150px;
+                margin-left: 50px;
+                margin-right: 50px;
+                margin-bottom: 28px;
+            }
+
+            .celebi img {
+                width: 220px;
+                margin-left: 50px;
+                margin-right: 50px;
+                margin-bottom: 22px;
+            }
+
+            .phantump img {
+                width: 210px;
+                margin-left: 50px;
+                margin-right: 50px;
+                margin-bottom: 8px;
+            }
+            .umbreon img {
+                width: 220px;
+                margin-left: 50px;
+                margin-right: 50px;
+                margin-bottom: 0px;
+            }
+
+            .audio {
+                background-color: rgb(235, 27, 172);
+                color: aliceblue;
+                width: 150px;
+                height: 35px;
+                border-radius: 12px;
+                line-height: 1.6;
+                box-shadow: 0 0 10px #00000080;
+                font-family: 'Times New Roman', Times, serif;
+
+            }
+
+            li {
+                list-style-type: none;
+            }
+            .info{
+                background-color: rgb(251, 135, 220);
+                color: black;
+                padding: 20px;
+                border-radius: 12px;
+                font-size: 20px;
+                line-height: 1.6;
+                box-shadow: 0 0 10px #00000080;
+            }
+        </style>
+    </head>
+    <body>
+        <center>
+            <div class="caja1" style="font-size: 30px; font-family: Georgia, 'Times New Roman', Times, serif;">
+
+                <h1>Pokemones :p</h1>
+            </div>
+        </center>
+            <div class="fondo">
+            <div class="contenidocentral">
+        <center>
+            <div class="caja2">
+                <ul>
+                    <li class="jigglypuff">
+                        <h2>Jigglypuff</h2>
+                        <img src="images/jigglypuff.png" alt="">
+                        <!--elemento de audio-->
+                        <audio id="jigglypuff" src="audios/jigglypuff.mp3"></audio>
+                        <!--boton que reproduce sonido-->
+                        <button onclick="document.getElementById('jigglypuff').play()" class="audio">Reproducir</button>
+                    </li>
+                    <li class="combee">
+                        <h2>Combee</h2>
+                        <img src="images/combee.png" alt="">
+                        <!--elemento de audio-->
+                        <audio id="combee" src="audios/combee.mp3"></audio>
+                        <!--boton que reproduce sonido-->
+                        <button onclick="document.getElementById('combee').play()" class="audio">Reproducir</button>
+                    </li>
+                    <li class="phanpy">
+                        <h2>Phanpy</h2>
+                        <img src="images/phanpy.png" alt="">
+                        <!--elemento de audio-->
+                        <audio id="phanpy" src="audios/phanpy.mp3"></audio>
+                        <!--boton que reproduce sonido-->
+                        <button onclick="document.getElementById('combee').play()" class="audio">Reproducir</button>
+                    </li>
+                    <li class="celebi">
+                        <h2>Celebi</h2>
+                        <img src="images/celebi.png" alt="">
+                        <!--elemento de audio-->
+                        <audio id="celebi" src="audios/ccelebi.mp3"></audio>
+                        <!--boton que reproduce sonido-->
+                        <button onclick="document.getElementById('celebi').play()" class="audio">Reproducir</button>
+                    </li>
+                    <li class="phantump">
+                        <h2>Phantump</h2>
+                        <img src="images/phantump.png" alt="">
+                        <!--elemento de audio-->
+                        <audio id="phantump" src="audios/phantump.mp3"></audio>
+                        <!--boton que reproduce sonido-->
+                        <button onclick="document.getElementById('phantump').play()" class="audio">Reproducir</button>
+                    </li>
+                    <li class="umbreon">
+                        <h2>Umbreon</h2>
+                        <img src="images/umbreon.png" alt="">
+                        <!--elemento de audio-->
+                        <audio id="umbreon" src="audios/umbreon.mp3"></audio>
+                        <!--boton que reproduce sonido-->
+                        <button onclick="document.getElementById('umbreon').play()" class="audio">Reproducir</button>
+                    </li>
+                        
+                </ul>
+            </div>
+            <div class="info">
+                <h2 style="font-family: Georgia, 'Times New Roman', Times, serif; margin-top: 90px;">Información de cada Pokémon</h2>
+                    <p style="font-family: Georgia, 'Times New Roman', Times, serif;"><strong>Jigglypuff:</strong> Pokémon de tipo Normal/Hada conocido por su canto, el cual duerme a quien lo escucha al adaptarse a sus ondas cerebrales. Evoluciona de Igglybuff con amistad y luego en Wigglytuff con una Piedra Lunar. Su cuerpo redondo le permite inflarse como un globo, y en el anime es recordado por cantar y dibujar en la cara de quienes se duermen. Su nombre combina “jiggly” y “puff”, y suele habitar en praderas y bosques tranquilos. También es un personaje jugable en Super Smash Bros., donde es sorprendentemente eficaz.</p>
+                    <p style="font-family: Georgia, 'Times New Roman', Times, serif;"><strong>Combee:</strong> Pokémon de tipo Bicho/Volador con forma de panal compuesto por tres caras. Vive en enjambres recolectando néctar para su reina, Vespiquen. Solo las hembras, identificables por un triángulo rojo en su rostro, pueden evolucionar. Nace de huevos puestos por Vespiquen y su habilidad Recolector de Miel le permite atraer miel tras los combates. Su nombre combina “comb” (panal) y “bee” (abeja), y representa a las abejas obreras dentro de la colmena.</p>
+                    <p style="font-family: Georgia, 'Times New Roman', Times, serif;"><strong>Phanpy:</strong> Pokémon de tipo Tierra de la segunda generación, con forma de elefante bebé azul y actitud juguetona. Vive en zonas cálidas y usa su trompa para excavar o jugar. A pesar de su tamaño, es fuerte y puede embestir enrollándose. Nace de un huevo Pokémon y evoluciona a Donphan al nivel 25. Tiene la habilidad Pickup y un color shiny verde agua. En el anime, Ash tuvo un Phanpy que nació de un huevo y luego evolucionó, demostrando ser un Pokémon muy poderoso.</p>
+                    <p style="font-family: Georgia, 'Times New Roman', Times, serif;"><strong>Celebi:</strong> Celebi es un Pokémon legendario de tipo Psíquico/Planta conocido como el Guardián del Bosque y símbolo de paz y esperanza. Puede viajar en el tiempo y aparece solo en bosques en armonía, especialmente en el Bosque de Ilusión de Johto. Se cree que nace de la energía vital de la naturaleza y su presencia marca el inicio de una nueva era. Tiene el poder de curar y revivir plantas, y suele obtenerse solo por eventos especiales. Ocupa el puesto #251 en la Pokédex y ha tenido un rol destacado en películas como Pokémon 4Ever.</p>
+                    <p style="font-family: Georgia, 'Times New Roman', Times, serif;"><strong>Phantump:</strong> Pokémon de tipo Fantasma/Planta que nace cuando el espíritu de un niño perdido posee un tocón en el bosque. Aunque su origen es trágico, tiene una apariencia adorable y se dice que puede imitar la voz de un niño. Vive en bosques oscuros y evoluciona a Trevenant al intercambiarlo. Está inspirado en los kodamas del folclore japonés y destaca por su mezcla de ternura y misterio.</p>
+                    <p style="font-family: Georgia, 'Times New Roman', Times, serif;"><strong>Umbreon:</strong> Pokémon de tipo Siniestro introducido en la segunda generación. Evoluciona de Eevee al subir de nivel con alta amistad durante la noche, reflejando un fuerte vínculo y la influencia de la oscuridad. Destaca por su pelaje negro con anillos amarillos que brillan al sentirse amenazado. Inspirado en criaturas nocturnas y espíritus lunares, Umbreon es conocido por su lealtad, gran defensa y diseño elegante. Su versión shiny tiene anillos azul celeste, lo que lo hace muy popular entre los fans.</p>
+
+            </div>
+        </center>
+        </div>
+        </div>
+        <div class="caja3"></div>
+        <div class="caja4"></div>
+    </body>
+</html>
